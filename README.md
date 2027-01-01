@@ -14,3 +14,6 @@ React, Node.js, Express, MongoDB Atlas
 1. Create server/.env with PORT=5000, MONGO_URI, JWT_SECRET
 2. cd server, then npm install, then node server.js
 3. cd client, then npm install, then npm run dev
+
+- Real-time task updates using Socket.IO
+- Responsive task management interface
